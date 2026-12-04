@@ -8,7 +8,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3500&pause=900&color=00D8FF&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Zedas030;Building+my+own+Jarvis;My+Raspberry+Pi+runs+more+services+than+I+have+hobbies;Letting+AI+agents+build+cities;If+I+do+it+twice%2C+I+automate+it" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3500&pause=900&color=00D8FF&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Zedas030;Building+my+own+Jarvis;Jarvis+now+lives+on+its+own+Linux+server;My+Raspberry+Pi+runs+more+services+than+I+have+hobbies;Letting+AI+agents+build+cities;If+I+do+it+twice%2C+I+automate+it" alt="Typing SVG"/>
   </a>
 </div>
 
@@ -26,29 +26,74 @@
 <h2>👨🏻‍💻 &nbsp;A little bit about me</h2>
 
 <div align="center">
-  <img src="./assets/terminal.svg?v=en2" width="760" alt="Terminal with whoami, projects and uptime"/>
+  <img src="./assets/terminal.svg?v=en3" width="760" alt="Terminal with whoami, projects and uptime"/>
 </div>
 
 ### 🛠️ Tech I build with
 
-[![Skills](https://skillicons.dev/icons?i=py,js,html,css,cs,bash,powershell,docker,linux,raspberrypi,nginx,git,github,githubactions,vscode,windows&perline=16)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=py,js,html,css,cs,bash,powershell,linux,ubuntu,docker,raspberrypi,nginx,sqlite,git,github,githubactions,vscode,windows&perline=18)](https://skillicons.dev)
 
-![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white)
-![Zigbee](https://img.shields.io/badge/Zigbee-EB0443?style=for-the-badge&logo=zigbee&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Pi-hole](https://img.shields.io/badge/Pi--hole-96060C?style=for-the-badge&logo=pihole&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+<table>
+  <tr><td><b>🏠&nbsp;Smart home</b></td><td>
+    <img src="https://img.shields.io/badge/Home%20Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white" alt="Home Assistant"/>
+    <img src="https://img.shields.io/badge/Zigbee-EB0443?style=for-the-badge&logo=zigbee&logoColor=white" alt="Zigbee"/>
+    <img src="https://img.shields.io/badge/ESPHome-000000?style=for-the-badge&logo=esphome&logoColor=white" alt="ESPHome"/>
+    <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT"/>
+    <img src="https://img.shields.io/badge/Philips%20Hue-0065D3?style=for-the-badge&logo=philipshue&logoColor=white" alt="Philips Hue"/>
+    <img src="https://img.shields.io/badge/Sonos-000000?style=for-the-badge&logo=sonos&logoColor=white" alt="Sonos"/>
+    <img src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify"/>
+  </td></tr>
+  <tr><td><b>🐧&nbsp;Homelab & Linux</b></td><td>
+    <img src="https://img.shields.io/badge/Ubuntu%20Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu Server"/>
+    <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi"/>
+    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+    <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus"/>
+    <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
+    <img src="https://img.shields.io/badge/Pi--hole-96060C?style=for-the-badge&logo=pihole&logoColor=white" alt="Pi-hole"/>
+    <img src="https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white" alt="Tailscale"/>
+    <img src="https://img.shields.io/badge/Syncthing-0891D1?style=for-the-badge&logo=syncthing&logoColor=white" alt="Syncthing"/>
+  </td></tr>
+  <tr><td><b>🧠&nbsp;AI & voice</b></td><td>
+    <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/>
+    <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
+    <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+    <img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge" alt="Whisper"/>
+    <img src="https://img.shields.io/badge/Piper%20TTS-0e7490?style=for-the-badge" alt="Piper TTS"/>
+    <img src="https://img.shields.io/badge/openWakeWord-0e7490?style=for-the-badge" alt="openWakeWord"/>
+    <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX"/>
+  </td></tr>
+  <tr><td><b>⚙️&nbsp;Backend & web</b></td><td>
+    <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+    <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+    <img src="https://img.shields.io/badge/WebSockets-0e7490?style=for-the-badge" alt="WebSockets"/>
+    <img src="https://img.shields.io/badge/three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="three.js"/>
+  </td></tr>
+  <tr><td><b>🖨️&nbsp;Maker corner</b></td><td>
+    <img src="https://img.shields.io/badge/Bambu%20Lab%20X1C-00AE42?style=for-the-badge&logo=bambulab&logoColor=white" alt="Bambu Lab X1C"/>
+    <img src="https://img.shields.io/badge/CadQuery-0e7490?style=for-the-badge" alt="CadQuery"/>
+  </td></tr>
+</table>
+
+### 🏡 What runs at home
+
+Everything below is self-hosted and runs around the clock – no cloud subscription needed except the AI brain.
+
+| | Box | What it does |
+|:-:|---|---|
+| 🐧 | **Ubuntu home server** | Small, quiet office PC, headless. Runs **Jarvis 24/7** as a systemd service, a local LLM with Ollama as fallback and for memory search, encrypted disk unlocked by TPM, key-only SSH, firewall and nightly backups to the NAS. |
+| 🍓 | **Raspberry Pi** | The homelab's control tower: Pi-hole, Prometheus + Grafana, a network monitoring dashboard, and my watchdogs – restore-probe, update-airlock, power-hog-detective, blast-radius and friends. |
+| 🏠 | **Second Pi** | Home Assistant OS with Zigbee (ZHA): presence sensors, lights, heating, smart plugs, solar battery. |
+| 🎙️ | **Voice satellites** | ESP32 microphones in the rooms with a custom-trained *Jarvis* wake word. Jarvis answers on the speaker of the room you are in. |
+| ☀️ | **Solar + battery** | Zero-export control and battery health tracking, all from Home Assistant data. |
+| 🔒 | **Tailscale** | Everything is reachable from my phone and iPad on the road, nothing is opened to the internet. |
+
+**What Jarvis does today:** controls the apartment by voice, plays music on the right speaker, remembers conversations (word + meaning search), learns from its own mishearings, only reacts to my voice (not the TV), writes a daily digest, reads mails, answers "why did that light turn on?" and "what fails if X fails?", and checks my golf training and health data. If the Claude limit is reached, Groq, Gemini or the local Ollama take over.
 
 ### 🚀 Projects
 
 | | Project | What it does |
 |:-:|---|---|
-| 🤖 | **[jarvis-hud](https://github.com/Zedas030/jarvis-hud)** | Self-hosted voice assistant with memory, smart home control and a HUD, powered by the Claude Code CLI. |
+| 🤖 | **[jarvis-hud](https://github.com/Zedas030/jarvis-hud)** | Self-hosted voice assistant with memory, smart home control and a HUD, powered by the Claude Code CLI. Since v2.0.0 it runs 24/7 on its own Linux server, with room satellites, local Whisper/Ollama fallbacks and a speaker check that ignores the TV. |
 | 🧪 | **[restore-probe](https://github.com/Zedas030/restore-probe)** | Proves every night that backups can really be restored: restores them into an isolated sandbox and compares the data with production. |
 | 🧭 | **[homelab-drift](https://github.com/Zedas030/homelab-drift)** | Documentation of the homelab generated from the real system state, with an alert when something undocumented changes. |
 | 💥 | **[blast-radius](https://github.com/Zedas030/blast-radius)** | Automatic dependency map of the homelab and smart home that answers "what fails if X fails?" – with a SPOF list and the likely cause when many Home Assistant entities drop out at once. |
